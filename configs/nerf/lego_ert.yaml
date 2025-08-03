@@ -1,0 +1,43 @@
+parent_cfg: configs/nerf/lego.yaml
+
+task_arg:
+  N_rays: 1024 
+  chunk_size: 4096 
+  white_bkgd: 1 
+  N_samples: 64 
+  N_importance: 128 
+  no_batching: True 
+  use_viewdirs: True 
+  lindisp: False
+  perturb: 1
+  raw_noise_std: 0
+  use_pe: True 
+  test_skip: 1 
+  precrop_iters: 500
+  precrop_frac: 0.5
+
+  # ESS (Empty Space Skipping) parameters
+  use_ess: True                          
+  ess_resolution: [144, 256, 160]      
+  ess_bbox_min: [-1.5, -1.5, -1.5]    
+  ess_bbox_max: [1.5, 1.5, 1.5]        
+  ess_subsample_resolution: [3, 3, 3]   
+  ess_occupancy_threshold: 0.01        
+  voxel_batch_size: 16384              
+  ess_grid_path: ""                     
+
+  # ERT (Early Ray Termination) parameters - Multi-Pass Implementation
+  use_ert: True           
+  ert_transmittance_threshold: 0.01   
+  ert_min_samples: 8                   
+  ert_samples_per_pass: 8         
+  
+  ert_adaptive_threshold: false       
+  ert_warmup_passes: 1                     
+  
+  ert_start_iteration: 0                
+  ert_coarse_only: False               
+
+exp_name: "nerf_multipass_ert"
+
+#trained_model_dir: "data/trained_model/nerf_replication/lego/nerf_ert"

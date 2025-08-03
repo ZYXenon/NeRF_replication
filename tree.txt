@@ -1,0 +1,192 @@
+文件夹 PATH 列表
+卷序列号为 52F1-BA9D
+D:.
+│  .gitattributes
+│  .gitignore
+│  check_cfg.py
+│  README.md
+│  requirements.txt
+│  run.py
+│  train.py
+│  tree.txt
+│  video.py
+│  
+├─configs
+│  │  default.yaml
+│  │  
+│  ├─img_fit
+│  │      lego_view0.yaml
+│  │      
+│  └─nerf
+│          lego.yaml
+│          lego_ert.yaml
+│          lego_ess.yaml
+│          
+├─scripts
+│      colmap2nerf.py
+│      download_blender.sh
+│      
+└─src
+    │  __init__.py
+    │  
+    ├─config
+    │  │  config.py
+    │  │  yacs.py
+    │  │  __init__.py
+    │  │  
+    │  └─__pycache__
+    │          config.cpython-310.pyc
+    │          config.cpython-312.pyc
+    │          yacs.cpython-310.pyc
+    │          yacs.cpython-312.pyc
+    │          __init__.cpython-310.pyc
+    │          __init__.cpython-312.pyc
+    │          
+    ├─datasets
+    │  │  collate_batch.py
+    │  │  dataset_catalog.py
+    │  │  latent.py
+    │  │  light_stage.py
+    │  │  make_dataset.py
+    │  │  samplers.py
+    │  │  __init__.py
+    │  │  
+    │  ├─img_fit
+    │  │      synthetic.py
+    │  │      
+    │  ├─nerf
+    │  │  │  blender.py
+    │  │  │  
+    │  │  └─__pycache__
+    │  │          blender.cpython-310.pyc
+    │  │          
+    │  └─__pycache__
+    │          collate_batch.cpython-310.pyc
+    │          dataset_catalog.cpython-310.pyc
+    │          dataset_catalog.cpython-312.pyc
+    │          make_dataset.cpython-310.pyc
+    │          make_dataset.cpython-312.pyc
+    │          samplers.cpython-310.pyc
+    │          samplers.cpython-312.pyc
+    │          __init__.cpython-310.pyc
+    │          __init__.cpython-312.pyc
+    │          
+    ├─evaluators
+    │  │  img_fit.py
+    │  │  make_evaluator.py
+    │  │  nerf.py
+    │  │  __init__.py
+    │  │  
+    │  └─__pycache__
+    │          make_evaluator.cpython-310.pyc
+    │          nerf.cpython-310.pyc
+    │          __init__.cpython-310.pyc
+    │          
+    ├─models
+    │  │  make_network.py
+    │  │  __init__.py
+    │  │  
+    │  ├─encoding
+    │  │  │  dnerf.py
+    │  │  │  encoding_utils.py
+    │  │  │  freq.py
+    │  │  │  hashgrid.py
+    │  │  │  triplane.py
+    │  │  │  __init__.py
+    │  │  │  
+    │  │  ├─hashencoder
+    │  │  │  │  backend.py
+    │  │  │  │  hashgrid.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─src
+    │  │  │          bindings.cpp
+    │  │  │          hashencoder.cu
+    │  │  │          hashencoder.h
+    │  │  │          
+    │  │  └─__pycache__
+    │  │          freq.cpython-310.pyc
+    │  │          __init__.cpython-310.pyc
+    │  │          
+    │  ├─img_fit
+    │  │      network.py
+    │  │      
+    │  ├─nerf
+    │  │  │  network.py
+    │  │  │  
+    │  │  ├─renderer
+    │  │  │  │  ess_manager.py
+    │  │  │  │  ess_occupancy_grid.py
+    │  │  │  │  make_renderer.py
+    │  │  │  │  volume_renderer.py
+    │  │  │  │  __init__.py
+    │  │  │  │  
+    │  │  │  └─__pycache__
+    │  │  │          ess_occupancy_grid.cpython-310.pyc
+    │  │  │          make_renderer.cpython-310.pyc
+    │  │  │          volume_renderer.cpython-310.pyc
+    │  │  │          __init__.cpython-310.pyc
+    │  │  │          
+    │  │  └─__pycache__
+    │  │          network.cpython-310.pyc
+    │  │          
+    │  └─__pycache__
+    │          make_network.cpython-310.pyc
+    │          __init__.cpython-310.pyc
+    │          
+    ├─train
+    │  │  optimizer.py
+    │  │  recorder.py
+    │  │  scheduler.py
+    │  │  __init__.py
+    │  │  
+    │  └─trainers
+    │          make_trainer.py
+    │          nerf.py
+    │          trainer.py
+    │          __init__.py
+    │          
+    ├─utils
+    │  │  base_utils.py
+    │  │  data_config.py
+    │  │  data_utils.py
+    │  │  img_utils.py
+    │  │  mask_utils.py
+    │  │  mesh_utils.py
+    │  │  net_utils.py
+    │  │  vis_utils.py
+    │  │  
+    │  ├─colmap
+    │  │      build.py
+    │  │      build_windows_app.py
+    │  │      bundler_to_ply.py
+    │  │      clang_format_code.py
+    │  │      crawl_camera_specs.py
+    │  │      database.py
+    │  │      export_inlier_matches.py
+    │  │      export_inlier_pairs.py
+    │  │      export_to_bundler.py
+    │  │      export_to_visualsfm.py
+    │  │      flickr_downloader.py
+    │  │      merge_ply_files.py
+    │  │      nvm_to_ply.py
+    │  │      plyfile.py
+    │  │      read_write_dense.py
+    │  │      read_write_fused_vis.py
+    │  │      read_write_model.py
+    │  │      test_read_write_dense.py
+    │  │      test_read_write_fused_vis.py
+    │  │      test_read_write_model.py
+    │  │      visualize_model.py
+    │  │      
+    │  ├─optimizer
+    │  │      lr_scheduler.py
+    │  │      radam.py
+    │  │      
+    │  └─__pycache__
+    │          net_utils.cpython-310.pyc
+    │          
+    └─__pycache__
+            __init__.cpython-310.pyc
+            __init__.cpython-312.pyc
+            

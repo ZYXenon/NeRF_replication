@@ -1,0 +1,14 @@
+parent_cfg: configs/nerf/lego.yaml
+
+task_arg:
+  # ESS (Empty Space Skipping) parameters
+  use_ess: True                           
+  ess_resolution: [144, 256, 160]        
+  ess_bbox_min: [-1.5, -1.5, -1.5]     
+  ess_bbox_max: [1.5, 1.5, 1.5]        
+  ess_subsample_resolution: [3, 3, 3]    
+  ess_occupancy_threshold: 0.01       
+  voxel_batch_size: 16384               
+  ess_grid_path: ""                    
+
+exp_name: "nerf_ess"
